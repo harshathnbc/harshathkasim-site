@@ -20,14 +20,16 @@ here means `npm run build` plus actually loading the pages.
 ## Commands
 
 ```bash
-npm run dev      # port 3000 by default; the repo-root launch.json uses 3100
+npm run dev      # port 3000 by default; .claude/launch.json uses 3100
 npm run build
 npm run start
 npm run lint
 ```
 
-The dev-server entry in `D:\dev\.claude\launch.json` runs this on **port 3100**
-so it can sit alongside Ordiveo on 3000.
+The dev-server entry in [`.claude/launch.json`](.claude/launch.json) runs this on
+**port 3100** so it can sit alongside Ordiveo on 3000. It used to point at a shared
+`D:\dev\.claude\launch.json`, which was a path on a different machine and did not
+survive the move; each repo carries its own config now, as Ordiveo and Raqibo do.
 
 ## Structure
 
