@@ -2,8 +2,10 @@ import type { Dictionary } from "@/i18n/dictionaries";
 
 export default function Footer({
   newsletter,
+  footer,
 }: {
   newsletter: Dictionary["newsletter"];
+  footer: Dictionary["footer"];
 }) {
   return (
     <footer className="w-full border-t border-line/60 mt-24">
@@ -34,13 +36,27 @@ export default function Footer({
 
         <div className="mt-10 pt-8 border-t border-line/40 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs uppercase tracking-[0.16em] text-muted">
           <span dir="ltr">&copy; {new Date().getFullYear()} Harshath Kasim</span>
-          <a
-            href="mailto:hello@harshathkasim.com"
-            dir="ltr"
-            className="link-underline text-text-soft hover:text-text normal-case tracking-normal"
-          >
-            hello@harshathkasim.com
-          </a>
+          <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 normal-case tracking-normal">
+            {/*
+              Sitewide, plain follow link to Ordiveo. This site is the only
+              domain linking to ordiveo.com, so every page here vouching for
+              it is what gets its pages out of "discovered, not indexed".
+              Keep it a direct href: no nofollow, no UTM, no redirect.
+            */}
+            <a
+              href="https://ordiveo.com"
+              className="link-underline text-text-soft hover:text-text"
+            >
+              {footer.ordiveo}
+            </a>
+            <a
+              href="mailto:hello@harshathkasim.com"
+              dir="ltr"
+              className="link-underline text-text-soft hover:text-text"
+            >
+              hello@harshathkasim.com
+            </a>
+          </div>
         </div>
       </div>
     </footer>

@@ -9,6 +9,9 @@
     "placeholder": "you@example.com",
     "button": "اشتراك"
   },
+  "footer": {
+    "ordiveo": "أورديفيو — أدوات مجانية تعمل في المتصفح"
+  },
   "nav": {
     "skip": "تخطَّ إلى المحتوى",
     "menu": "القائمة",

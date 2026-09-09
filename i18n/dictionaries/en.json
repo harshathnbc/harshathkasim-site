@@ -9,6 +9,9 @@
     "placeholder": "you@example.com",
     "button": "Subscribe"
   },
+  "footer": {
+    "ordiveo": "Ordiveo — free browser tools"
+  },
   "nav": {
     "skip": "Skip to content",
     "menu": "Menu",

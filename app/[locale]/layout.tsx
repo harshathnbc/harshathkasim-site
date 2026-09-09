@@ -81,7 +81,7 @@ export default async function LocaleLayout({
         <main id="main-content" className="flex-1 w-full">
           {children}
         </main>
-        <Footer newsletter={dict.newsletter} />
+        <Footer newsletter={dict.newsletter} footer={dict.footer} />
         <Analytics />
         <SpeedInsights />
       </body>
