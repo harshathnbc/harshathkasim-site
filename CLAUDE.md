@@ -27,9 +27,9 @@ npm run lint
 ```
 
 The dev-server entry in [`.claude/launch.json`](.claude/launch.json) runs this on
-**port 3100** so it can sit alongside Ordiveo on 3000. It used to point at a shared
+**port 3100** to keep clear of other local servers. It used to point at a shared
 `D:\dev\.claude\launch.json`, which was a path on a different machine and did not
-survive the move; each repo carries its own config now, as Ordiveo and Raqibo do.
+survive the move; each repo carries its own config now.
 
 ## Structure
 
@@ -55,7 +55,7 @@ routes are all under `app/[locale]/`. Don't add anything to the empty ones.
 ## Conventions
 
 **Content is MDX on disk, one file per locale.** A project or article is a pair:
-`content/projects/ordiveo.en.mdx` and `content/projects/ordiveo.ar.mdx`. The
+`content/projects/nbc-erp.en.mdx` and `content/projects/nbc-erp.ar.mdx`. The
 loaders in `lib/` derive slugs from the filenames, so adding both files is all
 it takes for a page to exist — there is no index to register it in.
 
@@ -72,10 +72,6 @@ only be called from server components.
 **UI chrome copy lives in `i18n/dictionaries/*.json`; page content lives in
 MDX/JSON under `content/`.** Keep that split — the dictionaries are small and
 should stay that way.
-
-**Tools and prompts moved to ordiveo.com.** `next.config.mjs` holds permanent
-redirects for `/:locale/tools/*` and `/:locale/prompts` pointing at that site.
-Don't re-add tool routes here; new tools belong in the `ordiveo-site` repo.
 
 **Security headers are strict** and defined in `next.config.mjs`: CSP locked to
 `self` (no third-party scripts), HSTS with preload, `frame-ancestors 'none'`,

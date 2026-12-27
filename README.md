@@ -16,7 +16,7 @@ npm run dev -- -p 3100   # http://localhost:3100/en and /ar
 npm run build            # the only check there is; there is no test suite
 ```
 
-Port 3100 keeps this site out of the way of Ordiveo on 3000.
+Port 3100 keeps this site clear of other local servers.
 
 See [CLAUDE.md](CLAUDE.md) for the structure, conventions and security-header
 notes that matter when changing anything.
